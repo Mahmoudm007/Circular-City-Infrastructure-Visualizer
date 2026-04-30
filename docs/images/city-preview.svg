@@ -1,0 +1,65 @@
+<svg width="1200" height="640" viewBox="0 0 1200 640" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Circular city infrastructure visualizer preview</title>
+  <desc id="desc">A stylized circular city map with radial roads, ring roads, parcels, buildings, and facility markers.</desc>
+  <rect width="1200" height="640" rx="24" fill="#F5F8F6"/>
+  <path d="M0 520C170 474 259 568 411 535C563 502 639 379 809 392C979 405 1039 530 1200 487V640H0V520Z" fill="#E2EEE8"/>
+  <g opacity="0.38" stroke="#A9B8B2" stroke-width="1">
+    <path d="M80 120H1120"/>
+    <path d="M80 220H1120"/>
+    <path d="M80 320H1120"/>
+    <path d="M80 420H1120"/>
+    <path d="M80 520H1120"/>
+    <path d="M200 80V560"/>
+    <path d="M360 80V560"/>
+    <path d="M520 80V560"/>
+    <path d="M680 80V560"/>
+    <path d="M840 80V560"/>
+    <path d="M1000 80V560"/>
+  </g>
+  <g transform="translate(600 330)">
+    <circle r="236" fill="#EAF2EF" stroke="#26384C" stroke-opacity="0.24" stroke-width="10"/>
+    <path d="M0 -236L0 236M-167 -167L167 167M-236 0H236M-167 167L167 -167" stroke="#FFFFFF" stroke-width="15" stroke-linecap="round"/>
+    <circle r="58" fill="#CA4F4E" stroke="#FFFFFF" stroke-width="9"/>
+    <circle r="112" fill="none" stroke="#FFFFFF" stroke-width="15"/>
+    <circle r="168" fill="none" stroke="#FFFFFF" stroke-width="15"/>
+    <circle r="218" fill="none" stroke="#FFFFFF" stroke-width="15"/>
+    <path d="M0 -112A112 112 0 0 1 112 0L58 0A58 58 0 0 0 0 -58Z" fill="#F59342"/>
+    <path d="M112 0A112 112 0 0 1 0 112L0 58A58 58 0 0 0 58 0Z" fill="#F3C471"/>
+    <path d="M0 112A112 112 0 0 1 -112 0L-58 0A58 58 0 0 0 0 58Z" fill="#9ACF83"/>
+    <path d="M-112 0A112 112 0 0 1 0 -112L0 -58A58 58 0 0 0 -58 0Z" fill="#F59342"/>
+    <path d="M0 -168A168 168 0 0 1 119 -119L79 -79A112 112 0 0 0 0 -112Z" fill="#F7D693"/>
+    <path d="M119 -119A168 168 0 0 1 168 0H112A112 112 0 0 0 79 -79Z" fill="#9ACF83"/>
+    <path d="M168 0A168 168 0 0 1 119 119L79 79A112 112 0 0 0 112 0Z" fill="#F7D693"/>
+    <path d="M119 119A168 168 0 0 1 0 168V112A112 112 0 0 0 79 79Z" fill="#89AEE8"/>
+    <path d="M0 168A168 168 0 0 1 -119 119L-79 79A112 112 0 0 0 0 112Z" fill="#F3C471"/>
+    <path d="M-119 119A168 168 0 0 1 -168 0H-112A112 112 0 0 0 -79 79Z" fill="#9ACF83"/>
+    <path d="M-168 0A168 168 0 0 1 -119 -119L-79 -79A112 112 0 0 0 -112 0Z" fill="#F7D693"/>
+    <path d="M-119 -119A168 168 0 0 1 0 -168V-112A112 112 0 0 0 -79 -79Z" fill="#F3C471"/>
+    <g fill="#FFFFFF" stroke="#243345" stroke-opacity="0.32" stroke-width="3">
+      <path d="M-34 -28H-3V8H-34Z"/>
+      <path d="M7 -42H38V8H7Z"/>
+      <path d="M-16 18H25V48H-16Z"/>
+      <path d="M61 -76H88V-36H61Z"/>
+      <path d="M-98 46H-64V83H-98Z"/>
+      <path d="M73 70H112V96H73Z"/>
+      <path d="M-131 -96H-93V-62H-131Z"/>
+      <path d="M-22 -142H24V-111H-22Z"/>
+    </g>
+    <g>
+      <circle cx="0" cy="0" r="14" fill="#FF4C4C" stroke="#FFFFFF" stroke-width="5"/>
+      <circle cx="133" cy="-52" r="12" fill="#0099C8" stroke="#FFFFFF" stroke-width="5"/>
+      <circle cx="-146" cy="26" r="12" fill="#F5CB23" stroke="#FFFFFF" stroke-width="5"/>
+      <circle cx="78" cy="158" r="12" fill="#7469E8" stroke="#FFFFFF" stroke-width="5"/>
+      <circle cx="-76" cy="-174" r="12" fill="#27A764" stroke="#FFFFFF" stroke-width="5"/>
+    </g>
+  </g>
+  <g transform="translate(72 72)">
+    <rect width="300" height="156" rx="14" fill="#FFFFFF" stroke="#D5DFDA"/>
+    <text x="24" y="42" fill="#172033" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700">Generated City Plan</text>
+    <text x="24" y="76" fill="#617082" font-family="Inter, Arial, sans-serif" font-size="15">Ring roads, radial corridors,</text>
+    <text x="24" y="100" fill="#617082" font-family="Inter, Arial, sans-serif" font-size="15">parcels, buildings, and services</text>
+    <rect x="24" y="118" width="92" height="14" rx="7" fill="#F59342"/>
+    <rect x="126" y="118" width="62" height="14" rx="7" fill="#9ACF83"/>
+    <rect x="198" y="118" width="78" height="14" rx="7" fill="#89AEE8"/>
+  </g>
+</svg>

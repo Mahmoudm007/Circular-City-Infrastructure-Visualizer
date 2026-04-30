@@ -1,0 +1,455 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "category": "core",
+        "name": "Central Station",
+        "ring": 0,
+        "wedge": 0,
+        "notes": "Main transit hub"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1276,
+          51.5072
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "category": "energy",
+        "name": "District Energy Plant",
+        "ring": 1,
+        "wedge": 2,
+        "notes": "CHP Plant"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.12093199853149364,
+          51.50548064686202
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "category": "transit",
+        "name": "BRT Stop",
+        "ring": 1,
+        "wedge": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.12363513523146537,
+          51.51315694178256
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "category": "transit",
+        "name": "BRT Stop",
+        "ring": 1,
+        "wedge": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.11802870290376315,
+          51.50966708431701
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "category": "grocery",
+        "name": "Local Market",
+        "ring": 1,
+        "wedge": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.11802870290376315,
+          51.50966708431701
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "category": "park",
+        "name": "Neighborhood Park",
+        "ring": 1,
+        "wedge": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.11802870290376315,
+          51.50966708431701
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "category": "transit",
+        "name": "BRT Stop",
+        "ring": 1,
+        "wedge": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.11802973951044818,
+          51.5047321368566
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "category": "grocery",
+        "name": "Local Market",
+        "ring": 1,
+        "wedge": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.12363617183818902,
+          51.50124292459195
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "category": "park",
+        "name": "Neighborhood Park",
+        "ring": 1,
+        "wedge": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.12363617183818902,
+          51.50124292459195
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "category": "transit",
+        "name": "BRT Stop",
+        "ring": 1,
+        "wedge": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.13156382816181095,
+          51.50124292459195
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "category": "park",
+        "name": "Neighborhood Park",
+        "ring": 1,
+        "wedge": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.13156382816181095,
+          51.50124292459195
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "category": "grocery",
+        "name": "Local Market",
+        "ring": 1,
+        "wedge": 5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1371702604895518,
+          51.5047321368566
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "category": "transit",
+        "name": "BRT Stop",
+        "ring": 1,
+        "wedge": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.13717129709623682,
+          51.50966708431701
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "category": "transit",
+        "name": "BRT Stop",
+        "ring": 1,
+        "wedge": 7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1315648647685346,
+          51.51315694178256
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "category": "grocery",
+        "name": "Local Market",
+        "ring": 2,
+        "wedge": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.12034308462257297,
+          51.5181017406238
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "category": "education",
+        "name": "Primary School",
+        "ring": 2,
+        "wedge": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.12034308462257297,
+          51.5181017406238
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "category": "health",
+        "name": "Community Clinic",
+        "ring": 2,
+        "wedge": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.11008271276127325,
+          51.51171443712237
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "category": "grocery",
+        "name": "Local Market",
+        "ring": 2,
+        "wedge": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.11008618466007151,
+          51.50268295436034
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "category": "education",
+        "name": "Primary School",
+        "ring": 2,
+        "wedge": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.11008618466007151,
+          51.50268295436034
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "category": "park",
+        "name": "Neighborhood Park",
+        "ring": 2,
+        "wedge": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.11008618466007151,
+          51.50268295436034
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "category": "education",
+        "name": "Primary School",
+        "ring": 2,
+        "wedge": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.13485344347819528,
+          51.49629781182534
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "category": "grocery",
+        "name": "Local Market",
+        "ring": 2,
+        "wedge": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.14511728723872674,
+          51.51171443712237
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "category": "education",
+        "name": "Primary School",
+        "ring": 2,
+        "wedge": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.14511728723872674,
+          51.51171443712237
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "category": "park",
+        "name": "Neighborhood Park",
+        "ring": 3,
+        "wedge": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.10143695371343718,
+          51.5004509102607
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "category": "maas",
+        "name": "MaaS Perimeter Gateway",
+        "ring": 4,
+        "wedge": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.11295332550030857,
+          51.529197226163525
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "category": "maas",
+        "name": "MaaS Perimeter Gateway",
+        "ring": 4,
+        "wedge": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.09226394214129394,
+          51.49808276387086
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "category": "maas",
+        "name": "MaaS Perimeter Gateway",
+        "ring": 4,
+        "wedge": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.14223253840266806,
+          51.48520095159972
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "category": "maas",
+        "name": "MaaS Perimeter Gateway",
+        "ring": 4,
+        "wedge": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.16295019394854354,
+          51.516306615358594
+        ]
+      }
+    }
+  ]
+}

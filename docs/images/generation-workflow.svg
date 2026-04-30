@@ -1,0 +1,37 @@
+<svg width="1200" height="360" viewBox="0 0 1200 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Circular city generation workflow</title>
+  <desc id="desc">Workflow from configuration parameters to deterministic generation, visual preview, and GeoJSON export.</desc>
+  <rect width="1200" height="360" rx="24" fill="#F6F9FB"/>
+  <text x="64" y="72" fill="#172033" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="800">Generation Workflow</text>
+  <text x="64" y="108" fill="#657086" font-family="Inter, Arial, sans-serif" font-size="18">Parameter changes are converted into repeatable geometry and exported as practical city data.</text>
+  <g transform="translate(78 164)">
+    <rect width="220" height="118" rx="12" fill="#FFFFFF" stroke="#D4DEE8"/>
+    <text x="24" y="38" fill="#172033" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="800">1. Configure</text>
+    <text x="24" y="70" fill="#657086" font-family="Inter, Arial, sans-serif" font-size="15">seed, radius, rings,</text>
+    <text x="24" y="94" fill="#657086" font-family="Inter, Arial, sans-serif" font-size="15">spokes, density, green ratio</text>
+  </g>
+  <path d="M318 223H382" stroke="#8A99A8" stroke-width="4" stroke-linecap="round"/>
+  <path d="M382 223L368 211V235L382 223Z" fill="#8A99A8"/>
+  <g transform="translate(402 164)">
+    <rect width="220" height="118" rx="12" fill="#FFFFFF" stroke="#D4DEE8"/>
+    <text x="24" y="38" fill="#172033" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="800">2. Generate</text>
+    <text x="24" y="70" fill="#657086" font-family="Inter, Arial, sans-serif" font-size="15">rings, wedge parcels,</text>
+    <text x="24" y="94" fill="#657086" font-family="Inter, Arial, sans-serif" font-size="15">roads, buildings, facilities</text>
+  </g>
+  <path d="M642 223H706" stroke="#8A99A8" stroke-width="4" stroke-linecap="round"/>
+  <path d="M706 223L692 211V235L706 223Z" fill="#8A99A8"/>
+  <g transform="translate(726 164)">
+    <rect width="220" height="118" rx="12" fill="#FFFFFF" stroke="#D4DEE8"/>
+    <text x="24" y="38" fill="#172033" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="800">3. Visualize</text>
+    <text x="24" y="70" fill="#657086" font-family="Inter, Arial, sans-serif" font-size="15">interactive SVG preview</text>
+    <text x="24" y="94" fill="#657086" font-family="Inter, Arial, sans-serif" font-size="15">with summary metrics</text>
+  </g>
+  <path d="M966 223H1030" stroke="#8A99A8" stroke-width="4" stroke-linecap="round"/>
+  <path d="M1030 223L1016 211V235L1030 223Z" fill="#8A99A8"/>
+  <g transform="translate(1050 164)">
+    <rect width="96" height="118" rx="12" fill="#227C67" stroke="#1F6D5C"/>
+    <text x="48" y="42" text-anchor="middle" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="800">Export</text>
+    <text x="48" y="72" text-anchor="middle" fill="#DCEFEB" font-family="Inter, Arial, sans-serif" font-size="14">GeoJSON</text>
+    <text x="48" y="94" text-anchor="middle" fill="#DCEFEB" font-family="Inter, Arial, sans-serif" font-size="14">files</text>
+  </g>
+</svg>
